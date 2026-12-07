@@ -1,6 +1,6 @@
 # Hi, I'm María 👋
 
-**Data Analyst** based in **Barcelona**. I turn messy data into clear answers
+**Data & AI Analyst** based in **Barcelona**. I turn messy data into clear answers
 for business teams, using SQL, Python and dashboards.
 
 - 🎓 ESADE <!-- TODO: add your degree / master's and year -->
